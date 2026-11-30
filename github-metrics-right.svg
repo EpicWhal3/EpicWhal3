@@ -25,7 +25,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="69.64666666666666 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="69.75 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g stroke-width="2" fill="none" fill-rule="evenodd">
@@ -47,7 +47,7 @@
                                     <span class="prefix">Master</span>
                                     deployer
                                 </div>
-                                <div class="text">Repositories have been deployed 1674 times</div>
+                                <div class="text">Repositories have been deployed 1675 times</div>
                             </div>
                         </div>
                         <div class="achievement a largeable-width-half">
@@ -92,7 +92,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="3.8193018480492693 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="4.031485284052004 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g xmlns="http://www.w3.org/2000/svg" transform="translate(5 4)" fill="none" fill-rule="evenodd">
@@ -322,14 +322,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="378.31488683936135" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="378.31488683936135" y="0" width="33.55215609647358" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="411.86704293583495" y="0" width="23.98774164608556" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="435.8547845819205" y="0" width="9.427883774524108" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="445.2826683564446" y="0" width="7.8463939088380705" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="453.1290622652827" y="0" width="2.3759542008472274" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="455.5050164661299" y="0" width="0.23861396410416016" height="8" fill="#427819"/>
-                    <rect mask="url(#languages-bar)" x="455.7436304302341" y="0" width="4.256369569765911" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="378.25837576943746" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="378.25837576943746" y="0" width="33.54714421799556" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="411.80551998743306" y="0" width="23.984158459188517" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="435.78967844662156" y="0" width="9.426475477315222" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="445.21615392393676" y="0" width="7.845221847863846" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="453.0613757718006" y="0" width="2.4443121358655153" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="455.50568790766613" y="0" width="0.238578320964333" height="8" fill="#427819"/>
+                    <rect mask="url(#languages-bar)" x="455.74426622863047" y="0" width="4.255733771369531" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -341,7 +341,7 @@
                                 Jupyter Notebook
                             </div>
                             <small>
-                                <div>82.24%</div>
+                                <div>82.23%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -409,7 +409,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>0.52%</div>
+                                <div>0.53%</div>
                             </small>
                         </div>
                         <div class="field language details">
