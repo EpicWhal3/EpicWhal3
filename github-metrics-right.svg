@@ -25,7 +25,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="70.37 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="70.47333333333333 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g stroke-width="2" fill="none" fill-rule="evenodd">
@@ -47,7 +47,7 @@
                                     <span class="prefix">Master</span>
                                     deployer
                                 </div>
-                                <div class="text">Repositories have been deployed 1681 times</div>
+                                <div class="text">Repositories have been deployed 1682 times</div>
                             </div>
                         </div>
                         <div class="achievement a largeable-width-half">
@@ -60,7 +60,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="77.5 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="96.875 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g stroke-linecap="round" stroke-width="2" fill="none" fill-rule="evenodd">
@@ -79,7 +79,7 @@
                                     <span class="prefix">Super</span>
                                     polyglot
                                 </div>
-                                <div class="text">Using 12 different programming languages</div>
+                                <div class="text">Using 13 different programming languages</div>
                             </div>
                         </div>
                         <div class="achievement b largeable-width-half">
@@ -186,7 +186,7 @@
                                 <div class="title">
                                     <span class="prefix"></span>
                                     Developer
-                                    <span class="gh">ranked 5.39m out of 260m users</span>
+                                    <span class="gh">ranked 5.39m out of 262m users</span>
                                 </div>
                                 <div class="text">Published 18 public repositories</div>
                             </div>
@@ -312,7 +312,7 @@
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                         <path fill-rule="evenodd" d="M1.5 2.75a.25.25 0 01.25-.25h12.5a.25.25 0 01.25.25v8.5a.25.25 0 01-.25.25h-6.5a.75.75 0 00-.53.22L4.5 14.44v-2.19a.75.75 0 00-.75-.75h-2a.25.25 0 01-.25-.25v-8.5zM1.75 1A1.75 1.75 0 000 2.75v8.5C0 12.216.784 13 1.75 13H3v1.543a1.457 1.457 0 002.487 1.03L8.061 13h6.189A1.75 1.75 0 0016 11.25v-8.5A1.75 1.75 0 0014.25 1H1.75zm5.03 3.47a.75.75 0 010 1.06L5.31 7l1.47 1.47a.75.75 0 01-1.06 1.06l-2-2a.75.75 0 010-1.06l2-2a.75.75 0 011.06 0zm2.44 0a.75.75 0 000 1.06L10.69 7 9.22 8.47a.75.75 0 001.06 1.06l2-2a.75.75 0 000-1.06l-2-2a.75.75 0 00-1.06 0z"/>
                     </svg>
-                    12 Languages
+                    13 Languages
                 </h2>
             </section>
             <section class="column">
@@ -322,14 +322,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="378.25837576943746" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="378.25837576943746" y="0" width="33.54714421799556" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="411.80551998743306" y="0" width="23.984158459188517" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="435.78967844662156" y="0" width="9.426475477315222" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="445.21615392393676" y="0" width="7.845221847863846" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="453.0613757718006" y="0" width="2.4443121358655153" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="455.50568790766613" y="0" width="0.238578320964333" height="8" fill="#427819"/>
-                    <rect mask="url(#languages-bar)" x="455.74426622863047" y="0" width="4.255733771369531" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="375.3376970687886" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="375.3376970687886" y="0" width="33.28811378836981" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="408.6258108571584" y="0" width="23.798967528195263" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="432.42477838535365" y="0" width="9.353690027177391" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="441.778468412531" y="0" width="7.7846458664164775" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="449.5631142789475" y="0" width="5.944462154610116" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="455.50757643355763" y="0" width="0.23673616579973247" height="8" fill="#427819"/>
+                    <rect mask="url(#languages-bar)" x="455.7443125993574" y="0" width="4.255687400642577" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -341,7 +341,7 @@
                                 Jupyter Notebook
                             </div>
                             <small>
-                                <div>82.23%</div>
+                                <div>81.6%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -352,7 +352,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>5.21%</div>
+                                <div>5.17%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -363,7 +363,7 @@
                                 C#
                             </div>
                             <small>
-                                <div>1.71%</div>
+                                <div>1.69%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -387,7 +387,7 @@
                                 Go
                             </div>
                             <small>
-                                <div>7.29%</div>
+                                <div>7.24%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -398,7 +398,7 @@
                                 Java
                             </div>
                             <small>
-                                <div>2.05%</div>
+                                <div>2.03%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -409,7 +409,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>0.53%</div>
+                                <div>1.29%</div>
                             </small>
                         </div>
                         <div class="field language details">
